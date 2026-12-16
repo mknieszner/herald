@@ -1,0 +1,1 @@
+import{Gd as a,Zd as c,ba as o,ga as i,r as e}from"./chunk-B5OFN3ZK.js";var n=class r{active=c(i(a).observe("(max-width: 979px)").pipe(e(t=>t.matches)),{requireSync:!0});static \u0275fac=function(m){return new(m||r)};static \u0275prov=o({token:r,factory:r.\u0275fac,providedIn:"root"})};export{n as a};
